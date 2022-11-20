@@ -1,3 +1,5 @@
+## VS Code
+
 Random notes about Development
 
 **VS Code Shortcuts**
@@ -15,9 +17,15 @@ Ctrl + ` : Switching from terminal and editor
 * `⇪` is the Caps Lock key.
 * `fn` is the Function key.
 
+## C++
+
 **Build and Run g++ code**
 
 ```
 g++ -std=c++17 -Wall -O2 -o "a" "a.cpp"
 ./a < in
 ```
+
+**C++ Online**
+
+* https://cpp.sh/ (support C++17)
