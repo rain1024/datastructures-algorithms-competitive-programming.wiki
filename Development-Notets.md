@@ -4,12 +4,13 @@ Random notes about Development
 
 **VS Code Shortcuts**
 
-Hide/Show Panel
-
-
 ```
-⌃ + ` : Switching from terminal and editor
-⌘ + b : Toggle Sidebar Visibility
+Hide/Show Panel
+⌃`  : Switching from terminal and editor
+⌘b  : Toggle Sidebar Visibility
+
+Code Runner Extenions
+⌃⌥N : Run Code
 ```
 
 **Mac Keyboard Symbols**
@@ -26,8 +27,10 @@ Hide/Show Panel
 **Build and Run g++ code**
 
 ```
-g++ -std=c++17 -Wall -O2 -o "a" "a.cpp"
-./a < in
+g++ -std=c++17 -Wall -O2 -o "a" "a.cpp" && ./a < in
+g++ -std=c++17 -Wall -O2 -o "program" "program.cpp"
+export CPLUS_INCLUDE_PATH=/Library/Developer/CommandLineTools/usr/include/c++/v1/
+g++ -std=c++17 -Wall -O2 -I/Library/Developer/CommandLineTools/usr/include/c++/v1/ -o "program" "program.cpp" 
 ```
 
 **C++ Online**
