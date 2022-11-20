@@ -4,8 +4,12 @@ Random notes about Development
 
 **VS Code Shortcuts**
 
+Hide/Show Panel
+
+
 ```
-Ctrl + ` : Switching from terminal and editor
+⌃ + ` : Switching from terminal and editor
+⌘ + b : Toggle Sidebar Visibility
 ```
 
 **Mac Keyboard Symbols**
