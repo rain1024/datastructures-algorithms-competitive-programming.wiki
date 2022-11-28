@@ -5,12 +5,19 @@ Random notes about Development
 **VS Code Shortcuts**
 
 ```
-Hide/Show Panel
+# Hide/Show Panel
 ⌃`  : Switching from terminal and editor
 ⌘b  : Toggle Sidebar Visibility
 
-Code Runner Extenions
+# Code Runner Extenions
 ⌃⌥N : Run Code
+
+# File
+Ctrl-P: Browse Files...
+
+# Editor
+Split Left: Command `View: Split Editor Left` (VSEL)
+Close Editor: Command `View: Close Editor` 
 ```
 
 **Mac Keyboard Symbols**
