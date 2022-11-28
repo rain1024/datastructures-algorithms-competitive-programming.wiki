@@ -7,6 +7,7 @@ Random notes about Development
 ```
 # Line
 Cut Line: Command X
+
 # Hide/Show Panel
 ⌃`  : Switching from terminal and editor
 ⌘b  : Toggle Sidebar Visibility
