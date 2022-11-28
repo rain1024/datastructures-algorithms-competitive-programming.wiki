@@ -20,6 +20,9 @@ Split Left: Command `View: Split Editor Left` (VSEL)
 Close Editor: Command `View: Close Editor` 
 Change Group Order: Ctrl + Command + Arrows
 Switch File in Group: Ctrl + Tab or Alt + Command + Arrows
+
+## Natigate Objects
+Shitf + Command + .: Very powerfull!!!
 ```
 
 **Mac Keyboard Symbols**
