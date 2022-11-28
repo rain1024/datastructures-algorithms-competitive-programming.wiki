@@ -5,6 +5,8 @@ Random notes about Development
 **VS Code Shortcuts**
 
 ```
+# Line
+Cut Line: Command X
 # Hide/Show Panel
 ⌃`  : Switching from terminal and editor
 ⌘b  : Toggle Sidebar Visibility
