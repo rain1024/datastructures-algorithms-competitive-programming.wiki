@@ -15,9 +15,11 @@ Random notes about Development
 # File
 Ctrl-P: Browse Files...
 
-# Editor
+# Editor Group
 Split Left: Command `View: Split Editor Left` (VSEL)
 Close Editor: Command `View: Close Editor` 
+Change Group Order: Ctrl + Command + Arrows
+Switch File in Group: Ctrl + Tab or Alt + Command + Arrows
 ```
 
 **Mac Keyboard Symbols**
