@@ -24,6 +24,9 @@ Switch File in Group: Ctrl + Tab or Alt + Command + Arrows
 ## Natigate Objects
 Shitf + Command + .: Very powerfull!!!
 Command + Shitf + O: Find object (@local, #global)
+
+## Multipleline Editing
+Command + D
 ```
 
 **Mac Keyboard Symbols**
