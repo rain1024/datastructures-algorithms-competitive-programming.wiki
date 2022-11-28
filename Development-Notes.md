@@ -10,7 +10,7 @@ Random notes about Development
 ⌘b  : Toggle Sidebar Visibility
 
 # Code Runner Extenions
-⌃⌥N : Run Code
+⌃⌥N (Ctrl-Option-N): Run Code
 
 # File
 Ctrl-P: Browse Files...
