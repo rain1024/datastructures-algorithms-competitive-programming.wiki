@@ -24,6 +24,8 @@ Code Runner Extenions
 
 ### VSCode C++
 
+**Syntax Highlighting**
+
 **Extension [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)**
 
 * Run command `C/C++: Enable Error Squiggles` [1]
