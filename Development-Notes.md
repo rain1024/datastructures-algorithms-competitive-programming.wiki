@@ -50,6 +50,12 @@ Command + D
 
 **Extension [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)**
 
+C++ Setting
+
+```
+"C_Cpp.clang_format_fallbackStyle": "Google"
+```
+
 * Run command `C/C++: Enable Error Squiggles` [1]
 
 [1]: [How To enable Error squiggles in VS code // complete solution](https://www.youtube.com/watch?v=VAs1HuzKbjA&ab_channel=mohit)
