@@ -9,7 +9,7 @@ Random notes about Development
 Cut Line: Command X
 
 # Format Document
-CTRL-SHIFT-I (`⌃⇧I`) : Format Document
+CTRL-SHIFT-I (⌃⇧I) : Format Document
 
 # Hide/Show Panel
 ⌃`  : Switching from terminal and editor
