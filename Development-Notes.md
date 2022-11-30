@@ -48,9 +48,10 @@ Command + D
 
 **Syntax Highlighting**
 
-**Extension [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)**
+**Extension [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)** (C/C++ IntelliSense, debugging, and code browsing.)
 
 C++ Setting
+
 
 ```
 "C_Cpp.clang_format_fallbackStyle": "Google"
