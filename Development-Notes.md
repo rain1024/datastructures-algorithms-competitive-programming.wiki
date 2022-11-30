@@ -8,6 +8,9 @@ Random notes about Development
 # Line
 Cut Line: Command X
 
+# Format Document
+CTL-SHIFT-I (⌃⇧I) : Format Document
+
 # Hide/Show Panel
 ⌃`  : Switching from terminal and editor
 ⌘b  : Toggle Sidebar Visibility
