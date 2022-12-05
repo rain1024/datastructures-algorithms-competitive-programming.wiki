@@ -33,6 +33,10 @@ Command + Shitf + O: Find object (@local, #global)
 
 ## Multipleline Editing
 Command + D
+
+## Terminal
+Ctrl-Shift-[
+Ctrl-Shift-]
 ```
 
 **Mac Keyboard Symbols**
