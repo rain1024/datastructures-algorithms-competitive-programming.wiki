@@ -1,13 +1,42 @@
 # LLDB Debug Cheatsheet 
 
-**Controls**
+## Controls
 
-> `n (next)`
+Start the application: `r`
+> r
 
-**Breakpoints**
+Single step: `s`
 
-> Clear all breakpoint
+> s
+
+Step over: `n`, `next`
+
+> n
+
+Continue execution Until next breakpoint or end of program (or crash): `c`
+
+> c 
+
+### Breakpoints
+
+Set Breakpoint 
+
 > `breakpoint set -f case_study.cc -l 39`
+
+> `breakpoint set -l 39`
+
+List Breakpoints
+
+> `br l`
+
+
+Clear all breakpoint
+
+### Source
+
+> l (list)
+
+> l 
 
 **Frame**
 
@@ -15,15 +44,11 @@
 
 > `f 1`: 
 
-**Show source**
+## Variables
 
-> list 
+> `v`, `vo`
 
-**Variables**
-
-> `v`, `v0`
-
-Full Help
+# Full Help
 
 ```
 Debugger commands:
