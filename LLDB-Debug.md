@@ -1,10 +1,27 @@
 # LLDB Debug Cheatsheet 
 
+**Controls**
+
+> `n (next)`
+
+**Breakpoints**
+
+> Clear all breakpoint
+> `breakpoint set -f case_study.cc -l 39`
+
 **Frame**
 
-`f 0`: 
-`f 1`: 
+> `f 0`: 
 
+> `f 1`: 
+
+**Show source**
+
+> list 
+
+**Variables**
+
+> `v`, `v0`
 
 Full Help
 
