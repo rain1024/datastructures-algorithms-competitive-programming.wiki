@@ -1,7 +1,11 @@
 Steps 
 
+On local
+
 1. Install [VSCode](https://code.visualstudio.com/)
 2. Install [Jupyter Extension](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
+
+On remote server
 
 Setup C++ Kernel
 
