@@ -1,7 +1,7 @@
 # Interactive Computing with Jupyter and VSCode
 
 1. Install [VSCode](https://code.visualstudio.com/)
-2. Install 
+2. Install [Jupyter Extension](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
 
 # References
 
