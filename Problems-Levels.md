@@ -27,6 +27,7 @@
 <tr>
 <td>👑</td>
 <td>Master</td>
+<td></td>
 <td>1800+</td>
 </tr>
 </table>
