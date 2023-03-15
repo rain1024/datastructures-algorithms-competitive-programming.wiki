@@ -1,17 +1,19 @@
 Steps 
 
-On local
+# On local machine
 
 1. Install [VSCode](https://code.visualstudio.com/)
 2. Install [Jupyter Extension](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
 
-On remote server
+# On remote server
 
-Setup C++ Kernel
+### Setup C++ Kernel
 
-Setup Rust Kernel
+### Setup Rust Kernel
 
+### Setup Java Kernel 
 
+* Install [IJava](https://github.com/SpencerPark/IJava)
 
 # References
 
