@@ -7,13 +7,28 @@ Steps
 
 # On remote server
 
+* Install [Anaconda]
+* Create and activate environement
+
+```
+conda create -n live-server python=3.8
+conda activate live-server
+```
+
 ### Setup C++ Kernel
 
 ### Setup Rust Kernel
 
 ### Setup Java Kernel 
 
+* Install [Java](https://www.java.com/en/)
 * Install [IJava](https://github.com/SpencerPark/IJava)
+
+```
+wget https://github.com/SpencerPark/IJava/releases/download/v1.3.0/ijava-1.3.0.zip
+unzip ijava-1.3.0.zip 
+sudo ~/anaconda3/envs/live-server/bin/python install.py
+```
 
 # References
 
