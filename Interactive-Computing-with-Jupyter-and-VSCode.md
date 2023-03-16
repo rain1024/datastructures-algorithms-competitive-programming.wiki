@@ -25,6 +25,22 @@ jupyter kernelspec list
 
 * Install [xeus-cling](https://github.com/jupyter-xeus/xeus-cling)
 
+Known Issue:
+
+We cannot define vector<int> as return type of function [1](), we must use `typedef` to walkthrought
+
+```
+#include <vector>
+
+using namespace std;
+
+typedef vector<int> vi;
+
+vi f(){
+  return vector<int>{1, 2, 3};
+}
+```
+
 ### Setup Rust Kernel
 
 ### Setup Java Kernel 
