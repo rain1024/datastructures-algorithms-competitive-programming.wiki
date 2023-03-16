@@ -1,0 +1,7 @@
+Awesome Resources about Data Structures and Algorithms and Competitive Programming
+
+* [Code] https://github.com/williamfiset/Algorithms
+* [Video] https://www.youtube.com/channel/UCD8yeTczadqdARzQUp29PJw
+* [Content] [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) `165k stars`
+* [Book] [CESE - Competitive Programmer’s Handbook](https://cses.fi/book/book.pdf), 2018
+* [Video] [Data Structures Playlist](https://www.youtube.com/playlist?list=PLI1t_8YX-Apv-UiRlnZwqqrRT8D1RhriX), Hackerrank
