@@ -40,7 +40,7 @@ input_line_42:2:17: error: function definition is not allowed here
 Interpreter Error: 
 ```
 
-We must use `typedef` to walkthrought
+We must use `typedef` to walkthrough
 
 ```
 #include <vector>
