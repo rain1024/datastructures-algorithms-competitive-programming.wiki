@@ -27,7 +27,20 @@ jupyter kernelspec list
 
 Known Issue:
 
-We cannot define vector<int> as return type of function [1](), we must use `typedef` to walkthrought
+We cannot define vector<int> as return type of function [1]()
+
+```
+vector<int> f(){
+    return vector<int>{1, 2, 3};
+}
+
+input_line_42:2:17: error: function definition is not allowed here
+ vector<int> f(){
+                ^
+Interpreter Error: 
+```
+
+We must use `typedef` to walkthrought
 
 ```
 #include <vector>
