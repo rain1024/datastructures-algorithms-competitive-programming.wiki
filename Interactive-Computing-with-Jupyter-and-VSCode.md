@@ -17,6 +17,8 @@ conda activate live-server
 
 ### Setup C++ Kernel
 
+* Install [xeus-cling](https://github.com/jupyter-xeus/xeus-cling)
+
 ### Setup Rust Kernel
 
 ### Setup Java Kernel 
