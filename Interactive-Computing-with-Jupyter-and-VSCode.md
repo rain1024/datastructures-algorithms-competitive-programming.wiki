@@ -15,6 +15,12 @@ conda create -n live-server python=3.8
 conda activate live-server
 ```
 
+List available kernels
+
+```
+jupyter kernelspec list
+```
+
 ### Setup C++ Kernel
 
 * Install [xeus-cling](https://github.com/jupyter-xeus/xeus-cling)
