@@ -27,7 +27,7 @@ jupyter kernelspec list
 
 Known Issue:
 
-We cannot define vector<int> as return type of function [1]()
+We cannot define vector<int> as return type of function [1](https://github.com/jupyter-xeus/xeus-cling/issues/40)
 
 ```
 vector<int> f(){
