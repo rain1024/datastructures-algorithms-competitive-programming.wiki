@@ -40,4 +40,5 @@ sudo ~/anaconda3/envs/live-server/bin/python install.py
 
 # References
 
+* https://github.com/jupyter/jupyter/wiki/Jupyter-kernels - all jupyter kernels
 * [Get started with Jupyter Notebooks in less than 4 minutes](https://www.youtube.com/watch?v=h1sAzPojKMg&ab_channel=VisualStudioCode), Visual Studio Code
