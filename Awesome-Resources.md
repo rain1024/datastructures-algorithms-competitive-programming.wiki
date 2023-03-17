@@ -6,3 +6,4 @@ Awesome Resources about Data Structures and Algorithms and Competitive Programmi
 * [Book] [CESE - Competitive Programmer’s Handbook](https://cses.fi/book/book.pdf), 2018
 * [Video] [Data Structures Playlist](https://www.youtube.com/playlist?list=PLI1t_8YX-Apv-UiRlnZwqqrRT8D1RhriX), Hackerrank
 * [Content] https://leetcode.com/explore/learn/card/linked-list/
+* [Content] https://www.topcoder.com/thrive/articles/Data%20Structures
