@@ -1,6 +1,7 @@
 Awesome Resources about Data Structures and Algorithms and Competitive Programming
 
 * [Code] https://github.com/williamfiset/Algorithms `14.5k stars`
+* [Code] https://github.com/mandliya/algorithms_and_data_structures `5.3k stars`
 * [Content] [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) `165k stars`
 * [Video] [WilliamFiset Youtube Channel](https://www.youtube.com/channel/UCD8yeTczadqdARzQUp29PJw)
 * [Video] [Data Structures Playlist](https://www.youtube.com/playlist?list=PLI1t_8YX-Apv-UiRlnZwqqrRT8D1RhriX), Hackerrank
