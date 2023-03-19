@@ -1,8 +1,8 @@
 Awesome Resources about Data Structures and Algorithms and Competitive Programming
 
+* [Content] [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) `165k stars`
 * [Code] https://github.com/williamfiset/Algorithms `14.5k stars`
 * [Code] https://github.com/mandliya/algorithms_and_data_structures `5.3k stars`
-* [Content] [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) `165k stars`
 
 Videos
 
