@@ -89,7 +89,7 @@ if(node != nullptr) { }
 if(node != NULL){ }
 ```
 
-Reference: [1](https://www.stroustrup.com/bs_faq2.html#null)
+Reference: [1](https://www.stroustrup.com/bs_faq2.html#null), [2](https://google.github.io/styleguide/cppguide.html#0_and_nullptr/NULL)
 
 
 ## IDE Online
