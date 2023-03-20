@@ -75,8 +75,24 @@ g++ -std=c++17 -Wall -O2 -o "program" "program.cpp"
 export CPLUS_INCLUDE_PATH=/Library/Developer/CommandLineTools/usr/include/c++/v1/
 g++ -std=c++17 -Wall -O2 -I/Library/Developer/CommandLineTools/usr/include/c++/v1/ -o "program" "program.cpp" 
 ```
+## C++ Coding Convention 
 
-**IDE Online**
+Rule 1: Compare with `null`, use !
+
+
+```
+/* Good way */
+if(!node) { } 
+
+/* Bad ways */
+if(node != nullptr) { }
+if(node != NULL){ }
+```
+
+Reference: [1](https://www.stroustrup.com/bs_faq2.html#null)
+
+
+## IDE Online
 
 * https://cpp.sh/ (support C++17)
 * https://www.onlinegdb.com/online_c++_compiler/
