@@ -77,8 +77,7 @@ g++ -std=c++17 -Wall -O2 -I/Library/Developer/CommandLineTools/usr/include/c++/v
 ```
 ## C++ Coding Convention 
 
-Rule 1: Compare with `null`, use !
-
+**Rule 1**: Check pointer is `null` or not, just use boolean operator (don't use `null` or `nullptr`)
 
 ```
 /* Good way */
@@ -90,7 +89,6 @@ if(node != NULL){ }
 ```
 
 Reference: [1](https://www.stroustrup.com/bs_faq2.html#null), [2](https://google.github.io/styleguide/cppguide.html#0_and_nullptr/NULL)
-
 
 ## IDE Online
 
