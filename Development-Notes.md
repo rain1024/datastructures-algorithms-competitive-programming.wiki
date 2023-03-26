@@ -96,6 +96,9 @@ Open multiple files
 
 ```
 cd problems/leetcode_id
+```
+
+```
 code -r cpp/main/solution.cpp cpp/main/solution.h data/1.in data/1.out data/2.in data/2.out data/3.in data/3.out
 ```
 
