@@ -90,6 +90,21 @@ if(node != NULL){ }
 
 Reference: [1](https://www.stroustrup.com/bs_faq2.html#null), [2](https://google.github.io/styleguide/cppguide.html#0_and_nullptr/NULL)
 
+## VSCode  Tips
+
+Open multiple files
+
+```
+cd problems/leetcode_id
+code -r cpp/main/solution.cpp cpp/main/solution.h data/1.in data/1.out data/2.in data/2.out data/3.in data/3.out
+```
+
+Run program
+
+```
+bazel run cpp/main:solution < data/1.in
+```
+
 ## IDE Online
 
 * https://cpp.sh/ (support C++17)
