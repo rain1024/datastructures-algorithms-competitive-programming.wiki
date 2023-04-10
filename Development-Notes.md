@@ -108,6 +108,12 @@ Run program
 bazel run cpp/main:solution < data/1.in
 ```
 
+Convert notebooks to README
+
+```
+jupyter nbconvert notebook.ipynb --to markdown; mv notebook.md README.md
+```
+
 ## IDE Online
 
 * https://cpp.sh/ (support C++17)
